@@ -1,0 +1,14 @@
+Remora relay code: for ONE Mac only ("mac-mini-2", the new Mac mini)
+Keep it private. It works like a password for your relay.
+
+RMR1-eyJ1Ijoid3NzOi8vNDUuNzcuMjUwLjIxNi92MS93cyIsInAiOiJCSlk1QXpSVTJoWEVwVGJkVHBNbFN6LUEtVDdrS1c1bERRdXp1UTkyRE9ZIiwidCI6IllGRWExSXFON21temZyYUMzckxXWUZ5ekZ5UDdLNm1NSERGZm9aa1RNOTAiLCJuIjoibWFjLW1pbmktMiJ9
+
+How to use it on the new Mac mini:
+1. Install Remora-Host-1.1.0.pkg and allow Screen Recording, Accessibility and Microphone.
+2. Menu bar: Remora > Settings... > Relay, paste the code above into "Relay code", then click Apply.
+   It should say: Connected to ... as mac-mini-2
+3. Sign in with your EXISTING Remora email and password (don't create a new account on this Mac).
+
+Another Mac needs its own code; ask Claude.
+To cut this Mac off: ask Claude to "revoke mac-mini-2".
+Delete this file once the code is pasted in.
